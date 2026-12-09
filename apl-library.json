@@ -1,20 +1,20 @@
 {
-  "name": "mfiles",
-  "package": "mfiles",
-  "version": "1.0.0",
-  "title": "مكتبة mfiles — مكتبة mfiles للغة APL للغة APL",
-  "description": "مكتبة mfiles للغة APL. كلمات عربية للغة APL تلف حزمة mfiles.",
-  "entry": "mfiles_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mfiles"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mfiles"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mfiles"
+ "name": "mfiles",
+ "package": "mfiles",
+ "version": "1.0.0",
+ "title": "مكتبة mfiles للغة APL",
+ "description": "مكتبة mfiles للغة APL. كلمات عربية للغة APL تلف حزمة mfiles.",
+ "entry": "mfiles_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mfiles"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mfiles"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mfiles"
 }
