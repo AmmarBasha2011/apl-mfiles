@@ -3,7 +3,7 @@
  "package": "mfiles",
  "version": "1.0.0",
  "title": "مكتبة mfiles للغة APL",
- "description": "مكتبة mfiles للغة APL. كلمات عربية للغة APL تلف حزمة mfiles.",
+ "description": "إدارة مستندات M-Files بأسماء عربية: إنشاء الكائنات وحذفها.",
  "entry": "mfiles_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
